@@ -1,4 +1,4 @@
-<h1 align="center">🧪 AI Red-Team Notes</h1>
+<h1 align="center"> AI Red-Team Notes</h1>
 
 <p align="center">
   Educational, defense-oriented notes on <b>LLM & AI-agent security</b> —
@@ -13,14 +13,14 @@
 
 ---
 
-## 📖 About
+##  About
 
 These are my working notes from studying and red-teaming large language models
 and **multi-agent AI systems**. The goal is to explain the *mechanisms* behind
 prompt-based attacks clearly enough that you can **recognize and defend against
 them** — the way a good web-security writeup teaches you both the bug and the fix.
 
-## 📝 Writeups
+##  Writeups
 
 | Writeup | What it covers |
 |---|---|
@@ -32,20 +32,20 @@ tooling, and safe places to practice.
 
 *More on the way — notes on evaluating agent robustness.*
 
-## 🧭 Guiding idea
+##  Guiding idea
 
 > An LLM can't reliably tell its own instructions apart from text it's only
 > supposed to be processing. Almost every attack in here is a variation on that
 > one fact — and almost every defense is a way of **not trusting text based on
 > where it appears.**
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 For education and defense only. Test only systems you own or are explicitly
 authorized to test. Nothing here is intended to help bypass safety measures or
 produce harmful content.
 
-## 📚 Core references
+##  Core references
 
 - [OWASP — LLM Prompt Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html)
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
