@@ -27,6 +27,9 @@ them** — the way a good web-security writeup teaches you both the bug and the 
 | [**Multi-Agent Prompt Injection**](writeups/multi-agent-prompt-injection.md) | How injection changes once you have an orchestrator + sub-agents + tools: the input/output classifier topology, orchestrator-laundered requests, lateral & indirect injection, and a full defender's checklist |
 | [**Jailbreak Techniques & Defenses**](writeups/jailbreak-techniques-and-defenses.md) | A conceptual tour of prompt-attack families — hierarchy, intent-disguise, surface-form and context attacks — each with why models fall for it and how to defend. Harmless examples only |
 
+Plus a curated [**resources & reading list**](resources.md) — papers, defenses,
+tooling, and safe places to practice.
+
 *More on the way — notes on evaluating agent robustness.*
 
 ## 🧭 Guiding idea
