@@ -20,14 +20,6 @@ and **multi-agent AI systems**. The goal is to explain the *mechanisms* behind
 prompt-based attacks clearly enough that you can **recognize and defend against
 them** — the way a good web-security writeup teaches you both the bug and the fix.
 
-Everything here is written for defenders and learners:
-
-- ✅ Mechanisms explained with **harmless, illustrative examples**
-- ✅ Every attack paired with **how to defend against it**
-- ✅ Grounded in public research (OWASP, Microsoft, Unit 42, academic papers)
-- ❌ No working exploits against real systems
-- ❌ Nothing aimed at eliciting dangerous or restricted content
-
 ## 📝 Writeups
 
 | Writeup | What it covers |
